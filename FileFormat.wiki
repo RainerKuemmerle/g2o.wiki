@@ -1,4 +1,3 @@
-= File Format =
 The g2o command line tool and the g2o_viewer are able to load an optimization
 problem from a human readable text file. Each line in the file stores a vertex,
 an edge, a data packet, or additional information.
@@ -13,30 +12,37 @@ are symmetric and positive semi-definite. We typically only store the
 upper-triangular block of the matrix in row-major order. For example, if the
 information matrix \( \mathbf{\Omega} \) is a \( 3 \times 3 \) matrix with the
 following elements
-\[ \begin{pmatrix}
-  q_{11} & q_{12} & q_{13} \\
-  q_{21} & q_{22} & q_{23} \\
-  q_{31} & q_{32} & q_{33}
-\end{pmatrix} , \]
-the serialization would be \( q_{11} q_{12} q_{13} q_{22} q_{23} q_{33} \).
+
+\[ \left( \begin{array}{ccc}
+  q_{11} \; q_{12} \; q_{13} \\
+  q_{21} \; q_{22} \; q_{23} \\
+  q_{31} \; q_{32} \; q_{33}
+\end{array} \right), \]
+
+the serialization would be \( q_{11} \; q_{12} \; q_{13} \; q_{22} \; q_{23} \; q_{33} \).
 
 == Vertices ==
 Vertex information follows the following syntax:
+
 <code>
 TAG ID CURRENT_ESTIMATE
 </code>
+
 Here, the <tt>TAG</tt> corresponds to the name under which the vertex class is
 know to the factory constructing the elements.
 
 == Edges / Constraints ==
 The (hyper-)edges or constraints are given in the following format:
+
 <code>
 TAG ID_SET MEASUREMENT INFORMATION_MATRIX
 </code>
+
 Here, the <tt>TAG</tt> corresponds to the name under which the edge class is
 known to the factory constructing the elements. The <tt>ID_SET</tt> is a list of
 vertex IDs which specifies to which vertices the edge is connected.
 
 == Specific Formats ==
-[[2D SLAM|FileFormat slam 2d]]
-[[3D SLAM|FileFormat slam 3d]]
+[[FileFormat slam 2d|2D SLAM]]
+
+[[FileFormat slam 3d|3D SLAM]]
