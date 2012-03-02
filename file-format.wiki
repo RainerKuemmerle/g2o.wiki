@@ -29,7 +29,7 @@ TAG ID CURRENT_ESTIMATE
 </code>
 
 Here, the <tt>TAG</tt> corresponds to the name under which the vertex class is
-know to the factory constructing the elements.
+known to the factory constructing the elements.
 
 == Edges / Constraints ==
 The (hyper-)edges or constraints are given in the following format:
@@ -42,7 +42,20 @@ Here, the <tt>TAG</tt> corresponds to the name under which the edge class is
 known to the factory constructing the elements. The <tt>ID_SET</tt> is a list of
 vertex IDs which specifies to which vertices the edge is connected.
 
-== Specific Formats ==
-[[FileFormat slam 2d|2D SLAM]]
+== Additional Information ==
+Currently, the following types of additional information is supported by
+g2o.
 
-[[FileFormat slam 3d|3D SLAM]]
+<code>
+FIX ID_SET
+</code>
+
+Allows to specify that the given set of vertices is fixed and its values
+are not changed by the optimization algorithms.
+
+== Specific Formats ==
+[[file format slam 2d|2D SLAM]]
+
+[[file format slam 3d|3D SLAM]]
+
+<!--vim: spell tw=72 -->
