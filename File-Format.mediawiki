@@ -54,8 +54,8 @@ Allows to specify that the given set of vertices is fixed and its values
 are not changed by the optimization algorithms.
 
 == Specific Formats ==
-[[file format slam 2d|2D SLAM]]
+[[File Format SLAM 2D|2D SLAM]]
 
-[[file format slam 3d|3D SLAM]]
+[[File Format SLAM 3D|3D SLAM]]
 
 <!--vim: spell tw=72 -->
