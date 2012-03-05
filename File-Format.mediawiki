@@ -41,6 +41,14 @@ following elements
 \end{array} \right), \]
 
 the serialization would be \( q_{11} \; q_{12} \; q_{13} \; q_{22} \; q_{23} \; q_{33} \).
+For a compact documentation we employ the following helper function.
+
+\[ \mathrm{info}(x,y,\vartheta) = \left( \begin{array}{ccc}
+  q_{xx} \; q_{xy} \; q_{x\vartheta} \\
+  q_{xy} \; q_{yy} \; q_{y\vartheta} \\
+  q_{x\vartheta} \; q_{y\vartheta} \; q_{\vartheta\vartheta}
+\end{array} \right), \]
+
 
 == Additional Information ==
 Currently, the following types of additional information is supported by
