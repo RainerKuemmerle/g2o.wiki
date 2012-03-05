@@ -6,21 +6,6 @@ an edge, a data packet, or additional information.
 Each line starts with a tag which specifies which kind of information is stored
 in this line. If the line starts with a '#', the line is regarded as comment.
 
-The information matrices or precision matrices which represent the uncertainty
-of the measurement error are the inverse of the covariance matrix. Hence, they
-are symmetric and positive semi-definite. We typically only store the
-upper-triangular block of the matrix in row-major order. For example, if the
-information matrix \( \mathbf{\Omega} \) is a \( 3 \times 3 \) matrix with the
-following elements
-
-\[ \left( \begin{array}{ccc}
-  q_{11} \; q_{12} \; q_{13} \\
-  q_{21} \; q_{22} \; q_{23} \\
-  q_{31} \; q_{32} \; q_{33}
-\end{array} \right), \]
-
-the serialization would be \( q_{11} \; q_{12} \; q_{13} \; q_{22} \; q_{23} \; q_{33} \).
-
 == Vertices ==
 Vertex information follows the following syntax:
 
@@ -41,6 +26,21 @@ TAG ID_SET MEASUREMENT INFORMATION_MATRIX
 Here, the <tt>TAG</tt> corresponds to the name under which the edge class is
 known to the factory constructing the elements. The <tt>ID_SET</tt> is a list of
 vertex IDs which specifies to which vertices the edge is connected.
+
+The information matrix or precision matrix which represent the uncertainty
+of the measurement error is the inverse of the covariance matrix. Hence, it is
+symmetric and positive semi-definite. We typically only store the
+upper-triangular block of the matrix in row-major order. For example, if the
+information matrix \( \mathbf{\Omega} \) is a \( 3 \times 3 \) matrix with the
+following elements
+
+\[ \left( \begin{array}{ccc}
+  q_{11} \; q_{12} \; q_{13} \\
+  q_{21} \; q_{22} \; q_{23} \\
+  q_{31} \; q_{32} \; q_{33}
+\end{array} \right), \]
+
+the serialization would be \( q_{11} \; q_{12} \; q_{13} \; q_{22} \; q_{23} \; q_{33} \).
 
 == Additional Information ==
 Currently, the following types of additional information is supported by
