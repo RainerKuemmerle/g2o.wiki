@@ -47,7 +47,7 @@ For a compact documentation we employ the following helper function.
   q_{xx} \; q_{xy} \; q_{x\vartheta} \\
   q_{xy} \; q_{yy} \; q_{y\vartheta} \\
   q_{x\vartheta} \; q_{y\vartheta} \; q_{\vartheta\vartheta}
-\end{array} \right), \]
+\end{array} \right). \]
 
 
 == Additional Information ==
