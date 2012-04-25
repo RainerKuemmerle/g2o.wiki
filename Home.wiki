@@ -1,1 +1,2 @@
-Welcome to the g2o wiki!
+== File Format ==
+Please see [[File Format]] for a description of the file format used by g2o to load data.
