@@ -1,7 +1,6 @@
 ## Preparation
 * Download Eigen from its homepage: http://eigen.tuxfamily.org/
 * Extract Eigen to a convenient location.
-* If you want to have the viewer of g2o
 
 If you want to use the GUI of g2o
 * Download and install the Qt SDK: http://qt.nokia.com/downloads/
