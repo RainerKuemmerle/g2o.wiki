@@ -1,6 +1,0 @@
-==CMake Setup==
-<tt>mkdir build <br />
-cd build <br />
-export CC=/usr/bin/clang  <br />
-export CXX=/usr/bin/clang++  <br />
-cmake -D_CMAKE_TOOLCHAIN_PREFIX=llvm- ..</tt>
